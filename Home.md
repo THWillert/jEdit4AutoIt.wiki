@@ -54,30 +54,7 @@ An installation of AutoIt3 and all the other tools you want e.g. Tidy ...
 |Quoted_String_Select_Next.bsh |	Searches and selects the next quoted string.||
 
 
-### Toggle.bsh
-Toggles words at cursor position, depending on the edit-mode.
 
-Mode AutoItScript:
-
-| 1 | 2 |
-|--------|--------|
-|True	|False|
-|And	|Or|
-|BitOR	|BitAND|
-|$GUI_CHECKED	|$GUI_UNCHECKED|
-|$GUI_ENABLE|	$GUI_DISABLE|
-|$GUI_SHOW| 	$GUI_HIDE|
-|$SW_SHOW|	$SW_HIDE|
-|$SW_ENABLE|	$SW_DISABLE|
-|$SW_LOCK	|$SW_UNLOCK|
-|$SW_MINIMIZE|	$SW_MAXIMIZE|
-|Global|	Local|
-|Else|	ElseIf|
-|Select	|Switch|
-|EndSelect	|EndSwitch|
-
-Installation of the config-files:
-`%appdata%/jEdit/toggle/EDITMODE/toggle.config`
 
 KeyWord_Search.bsh 	Online-Help.
 
