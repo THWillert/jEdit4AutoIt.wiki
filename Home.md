@@ -9,7 +9,7 @@ Erweitert jEdit zu einer IDE für [AutoIt](http://www.autoitscript.com).
 
 ![jeDit4AutoIt](https://thorsten-willert.de/Themen/jEdit/jEdit4AutoIt/bilder/Au3_1.png)
 
-### Behinhaltet:
+### Beinhaltet:
 
 - Edit-mode
 - Commando files
