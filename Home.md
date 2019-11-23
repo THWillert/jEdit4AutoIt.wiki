@@ -3,3 +3,27 @@
 In Arbeit ...
 
 Bis dahin bitte [jEdit4AutoIt](http://jedit4autoit.thorsten-willert.de/) benutzen.
+
+## Allgemeines
+- [Übersicht](https://github.com/THWillert/jEdit4AutoIt/wiki/%C3%9Cbersicht)
+- [Installation](https://github.com/THWillert/jEdit4AutoIt/wiki/Installation)
+
+## Startup scripts
+...
+
+## Erweiterungen für Plugins
+- [Commando files](https://github.com/THWillert/jEdit4AutoIt/wiki/Commando-Files)
+- [Ctags](https://github.com/THWillert/jEdit4AutoIt/wiki/Ctags)
+- [XInsert](https://github.com/THWillert/jEdit4AutoIt/wiki/Xinsert)
+- [Clipper](https://github.com/THWillert/jEdit4AutoIt/wiki/Clipper)
+
+## Macros
+- AutoIt
+  - [Macros](https://github.com/THWillert/jEdit4AutoIt/wiki/Macros-for-AutoIt)
+  - [Function Wizzard](https://github.com/THWillert/jEdit4AutoIt/wiki/Function-Wizzard)
+  - [Simple Präprozessor](https://github.com/THWillert/jEdit4AutoIt/wiki/Simple-Pr%C3%A4prozessor)
+- Für alle Edit-Modes
+  - [Macros](https://github.com/THWillert/jEdit4AutoIt/wiki/Macros)
+  - [Toggle](https://github.com/THWillert/jEdit4AutoIt/wiki/Toggle-Macro)
+
+
