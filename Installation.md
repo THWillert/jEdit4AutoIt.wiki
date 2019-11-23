@@ -15,8 +15,11 @@ It updates the edit-mode, XInsert and Clipper files to your installed UDFs.
 
 Edit-Mode
 Installation in:
+
 `%programfiles%/jEdit/modes/`
+
 Edit-mode entry in:
+
 `%programfiles%/jEdit/modes/catalog`
 
 ```xml
