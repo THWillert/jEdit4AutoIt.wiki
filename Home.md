@@ -5,7 +5,9 @@ In Arbeit ...
 Bis dahin bitte [jEdit4AutoIt](http://jedit4autoit.thorsten-willert.de/) benutzen.
 
 ## Übersicht
-Erweitert jEdit zu einer IDE für AutoIt.
+Erweitert jEdit zu einer IDE für [AutoIt](http://www.autoitscript.com).
+
+![jeDit4AutoIt](https://thorsten-willert.de/Themen/jEdit/jEdit4AutoIt/bilder/Au3_1.png)
 
 ### Behinhaltet:
 
@@ -62,8 +64,26 @@ Edit-mode entry in:
                                 FILE_NAME_GLOB="*.{au3}"/>
 ```
 
+### Console commando-files
 
+- au3_Au3check.xml
 
+![au3_Au3check](https://thorsten-willert.de/Themen/jEdit/jEdit4AutoIt/bilder/au3_Au3check.png)
+- au3_AutoIt3Wrapper.xml
+
+![au3_Au3Wrapper](https://thorsten-willert.de/Themen/jEdit/jEdit4AutoIt/bilder/au3_AutoIt3Wrapper.png)
+- au3_Compiler.xml
+
+![au3_Au3Compiler](https://thorsten-willert.de/Themen/jEdit/jEdit4AutoIt/bilder/au3_Compiler.png)
+- au3_Obfuscator.xml
+
+![au3_Au3Obfuscator](https://thorsten-willert.de/Themen/jEdit/jEdit4AutoIt/bilder/au3_Obfuscator.png)
+- au3_Run.xml
+
+![au3_Au3Obfuscator](https://thorsten-willert.de/Themen/jEdit/jEdit4AutoIt/bilder/au3_Run.png)
+- au3_Tidy.xml
+
+![au3_Au3Tidy](https://thorsten-willert.de/Themen/jEdit/jEdit4AutoIt/bilder/au3_Run.png)
 
 Requires:
 Console-plugin
@@ -88,6 +108,8 @@ It includes all:
 - GUI Control Styles
 - ...
 
+![au3_Au3Tidy](https://thorsten-willert.de/Themen/jEdit/jEdit4AutoIt/bilder/Au3_XInsert.png)![au3_Au3Tidy](https://thorsten-willert.de/Themen/jEdit/jEdit4AutoIt/bilder/Au3_XInsert_2.png)![au3_Au3Tidy](https://thorsten-willert.de/Themen/jEdit/jEdit4AutoIt/bilder/Au3_XInsert_3.png)
+
 Xinsert Requires:
 XInsert-plugin
 
@@ -97,11 +119,14 @@ If XInsert is to complex you can use instead this (or booth):
 Entries for all AutoIt Keywords, Functions, Statements and UDFs:
 Installation in:
 `%appdata%/jedit/clipper/`
+
 Requires:
 Clipper-plugin
 
 ### Ctags + Sidekick-plugin + CtagsSidekick-plugin:
 Lists all Functions, Include-Files, Global and Local Variables, Enums, Regions and Options in the Sidekick-Plugin.
+
+![au3_Au3Tidy](https://thorsten-willert.de/Themen/jEdit/jEdit4AutoIt/bilder/Au3_Ctags_Sidekick.png)
 
 Entry for the ctags.cnf:
 
@@ -125,6 +150,9 @@ ctags + Sidekick-plugin + CtagsSideKick-plugin
 
 Installation of ctags in:
 `%ProgramFiles%\ctags\`
+
+![au3_Au3Tidy](https://thorsten-willert.de/Themen/jEdit/jEdit4AutoIt/bilder/Au3_CtagsSideKick.png)
+![au3_Au3Tidy](https://thorsten-willert.de/Themen/jEdit/jEdit4AutoIt/bilder/Au3_SideKick.png)
 
 ### Macros only for AutoIt:
 |Macro|Description|Location|
