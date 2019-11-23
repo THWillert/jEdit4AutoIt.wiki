@@ -19,5 +19,5 @@
 
 ![au3_Au3Tidy](https://thorsten-willert.de/Themen/jEdit/jEdit4AutoIt/bilder/au3_Run.png)
 
-Requires:
+#### Requires
 Console-plugin
