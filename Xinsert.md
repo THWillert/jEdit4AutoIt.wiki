@@ -20,6 +20,5 @@ It includes all:
 
 ![au3_Au3Tidy](https://thorsten-willert.de/Themen/jEdit/jEdit4AutoIt/bilder/Au3_XInsert.png)![au3_Au3Tidy](https://thorsten-willert.de/Themen/jEdit/jEdit4AutoIt/bilder/Au3_XInsert_2.png)![au3_Au3Tidy](https://thorsten-willert.de/Themen/jEdit/jEdit4AutoIt/bilder/Au3_XInsert_3.png)
 
-**Xinsert Requires:**
-
+#### Requires
 XInsert-plugin
