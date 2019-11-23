@@ -1,5 +1,13 @@
 ### Function_Wizzard.bsh
-Creates a new function with description:
+
+Creates a new function with description.
+
+Input-mask:
+
+![Wizzard](./images/au3_Function_Wizzard.PNG)
+
+
+Result:
 
 ```autoit
 ; #FUNCTION# ===================================================================
