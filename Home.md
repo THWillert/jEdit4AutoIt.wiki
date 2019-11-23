@@ -39,55 +39,6 @@ An installation of AutoIt3 and all the other tools you want e.g. Tidy ...
 - WhiteSpace
 
 
-### Console commando-files
-
-- au3_Au3check.xml
-
-![au3_Au3check](https://thorsten-willert.de/Themen/jEdit/jEdit4AutoIt/bilder/au3_Au3check.png)
-- au3_AutoIt3Wrapper.xml
-
-![au3_Au3Wrapper](https://thorsten-willert.de/Themen/jEdit/jEdit4AutoIt/bilder/au3_AutoIt3Wrapper.png)
-- au3_Compiler.xml
-
-![au3_Au3Compiler](https://thorsten-willert.de/Themen/jEdit/jEdit4AutoIt/bilder/au3_Compiler.png)
-- au3_Obfuscator.xml
-
-![au3_Au3Obfuscator](https://thorsten-willert.de/Themen/jEdit/jEdit4AutoIt/bilder/au3_Obfuscator.png)
-- au3_Run.xml
-
-![au3_Au3Obfuscator](https://thorsten-willert.de/Themen/jEdit/jEdit4AutoIt/bilder/au3_Run.png)
-- au3_Tidy.xml
-
-![au3_Au3Tidy](https://thorsten-willert.de/Themen/jEdit/jEdit4AutoIt/bilder/au3_Run.png)
-
-Requires:
-Console-plugin
-
-### XInsert library
-It includes all:
-
-- Keywords
-- Statements (incl. macros for Select / Switch / Message-Loops)
-- Build-in functions
-- Options (incl. comment)
-- Macros
-- Keycodes
-- Windows Messages Codes
-- OSLang Codes
-- (some) CLSIDs
-- ENV variables
-- ENV variables available on the current system
-- Directives (incl. AutoIt3Wrapper, Obfuscator, Au3Check and Tidy)
-- All UDFs in the AutoIt/Include directory
-- All functions from this UDFs
-- GUI Control Styles
-- ...
-
-![au3_Au3Tidy](https://thorsten-willert.de/Themen/jEdit/jEdit4AutoIt/bilder/Au3_XInsert.png)![au3_Au3Tidy](https://thorsten-willert.de/Themen/jEdit/jEdit4AutoIt/bilder/Au3_XInsert_2.png)![au3_Au3Tidy](https://thorsten-willert.de/Themen/jEdit/jEdit4AutoIt/bilder/Au3_XInsert_3.png)
-
-Xinsert Requires:
-XInsert-plugin
-
 
 ### Clipper
 If XInsert is to complex you can use instead this (or booth):
