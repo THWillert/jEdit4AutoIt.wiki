@@ -4,7 +4,7 @@ Creates a new function with description.
 
 Input-mask:
 
-![Wizzard](./images/au3_Function_Wizzard.PNG)
+![Wizzard](https://github.com/THWillert/jEdit4AutoIt/blob/master/images/au3_Function_Wizzard.PNG)
 
 
 Result:
