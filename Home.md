@@ -37,5 +37,3 @@ An installation of AutoIt3 and all the other tools you want e.g. Tidy ...
 - Project Viewer
 - TextTools
 - WhiteSpace
-
-KeyWord_Search.bsh 	Online-Help.
