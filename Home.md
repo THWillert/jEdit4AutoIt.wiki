@@ -9,7 +9,8 @@ Bis dahin bitte [jEdit4AutoIt](http://jedit4autoit.thorsten-willert.de/) benutze
 - [Installation](https://github.com/THWillert/jEdit4AutoIt/wiki/Installation)
 
 ## Startup scripts
-...
+- AutoItStartUp.bsh
+- Functions.bsh
 
 ## Erweiterungen für Plugins
 - [Commando files](https://github.com/THWillert/jEdit4AutoIt/wiki/Commando-Files)
