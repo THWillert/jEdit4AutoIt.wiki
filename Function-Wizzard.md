@@ -4,28 +4,29 @@ Creates a new function with description.
 
 Input-mask:
 
-![Wizzard](https://github.com/THWillert/jEdit4AutoIt/blob/master/images/au3_Function_Wizzard.PNG)
+![Wizzard](https://github.com/THWillert/jEdit4AutoIt/blob/master/images/au3_Function_Wizzard.png)
 
 
 Result:
 
 ```autoit
 ; #FUNCTION# ===================================================================
-; Name ..........: _FF_DM_DownloadPause
-; Description ...: Pauses the specified download
-; AutoIt Version : V3.3.0.0
-; Requirement(s).: FF.au3 / MozRepl
-; Syntax ........: _FF_DM_DownloadPause($iID)
-; Parameter(s): .: $iID         - Download ID
-; Return Value ..: Success      - 1
-;                  Failure      - 0
-;                  @ERROR       -
+; Name ..........: READFUNCTIONS
+; Description ...: 
+; AutoIt Version : V3.3.14.5
+; Requirement(s).: Array.au3
+; Syntax ........: READFUNCTIONS($SFILE, $BINTERNAL)
+; Parameter(s): .: $SFILE       - 
+;                  $BINTERNAL   - 
+; Return Value ..: Success      - True
+;                  Failure      - False
+;                  @ERROR       - 
+;                  @EXTENDED    - 
 ; Author(s) .....: Thorsten Willert
-; Date ..........: Sat Mar 28 00:24:15 CET 2009
-; Related .......:
-; Link ..........:
+; Date ..........: Tue Dec 03 14:50:11 CET 2019
+; Example .......: Yes
 ; ==============================================================================
-Func _FF_DM_DownloadPause($iID)
+Func READFUNCTIONS($SFILE, $BINTERNAL)
 
-EndFunc   ;==>_FF_DM_DownloadPause
+EndFunc ;==> READFUNCTIONS
 ```
