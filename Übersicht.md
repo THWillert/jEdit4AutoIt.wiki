@@ -9,20 +9,27 @@ Erweitert jEdit zu einer IDE für [AutoIt](http://www.autoitscript.com).
 - Commando files
 - XInsert library
 - Clipper libraries
-- ctags
-- Macros
+- Macros (AutoIt und allgemeine)
 
 ### Benötigte Plugins und Software:
 
-- Console-plugin
-- Clipper-plugin
-- XInsert-plugin
-- Sidekick-plugin
-- CtagsSideKick-plugin
+#### AutoIt
+ Eine vorhandene Installation von AutoIt und aller benötigten Zusatsoftware, wie z.B. Tidy ...
 
-Eine vorhandene Installtion von AutoIt und aller benötigten Zusatsoftware, wie z.B. Tidy ...
+#### Ctags
+ ...
 
-### Zusätzliche empfohlene Plugins:
+#### jEdit-Plugins
+
+- [Console](http://plugins.jedit.org/plugins/?Console)
+- [Clipper](http://plugins.jedit.org/plugins/?Clipper)
+- [XInsert](http://plugins.jedit.org/plugins/?XInsert)
+- [Sidekick](http://plugins.jedit.org/plugins/?Sidekick)
+- [CtagsSideKick](http://plugins.jedit.org/plugins/?CtagsSidekick)
+
+Alle Plugins können über den in jEdit integrierten Plugin-Manager installiert werden.
+
+#### Zusätzliche empfohlene Plugins:
 
 - Context Menu
 - Column Ruler
