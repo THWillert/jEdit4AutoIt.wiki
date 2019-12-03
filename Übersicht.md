@@ -20,7 +20,7 @@ Erweitert jEdit zu einer IDE für [AutoIt](http://www.autoitscript.com).
 - Sidekick-plugin
 - CtagsSideKick-plugin
 
-An installation of AutoIt3 and all the other tools you want e.g. Tidy ...
+Eine vorhandene Installtion von AutoIt und aller benötigten Zusatsoftware, wie z.B. Tidy ...
 
 ### Zusätzliche empfohlene Plugins:
 
