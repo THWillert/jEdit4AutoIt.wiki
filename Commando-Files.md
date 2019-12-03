@@ -18,6 +18,9 @@
 - au3_Tidy.xml
 
 ![au3_Au3Tidy](https://raw.githubusercontent.com/THWillert/jEdit4AutoIt/master/images/au3_Tidy.png)
+- au3_Au3Stripper.xml
+
+![au3_Au3Stripper](https://raw.githubusercontent.com/THWillert/jEdit4AutoIt/master/images/au3_Au3Stripper.png)
 
 #### Requires
 Console-plugin
