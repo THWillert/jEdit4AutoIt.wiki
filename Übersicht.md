@@ -17,7 +17,8 @@ Erweitert jEdit zu einer IDE für [AutoIt](http://www.autoitscript.com).
  Eine vorhandene Installation von AutoIt und aller benötigten Zusatsoftware, wie z.B. Tidy ...
 
 #### Ctags
- ...
+[Ctags](http://ctags.sourceforge.net/)
+Ob aktuellere Versionen wie Universal-Ctags ebenfalls funktionieren habe ich noch nicht getestet.
 
 #### jEdit-Plugins
 
