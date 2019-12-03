@@ -1,13 +1,12 @@
 ### Function_Wizzard.bsh
 
-Creates a new function with description.
-
-Input-mask:
+Erzeugt eine Funktionsbeschreibung, inklusve Bausteinrumpf.
 
 ![Wizzard](https://github.com/THWillert/jEdit4AutoIt/blob/master/images/au3_Function_Wizzard.png)
 
+Stellt man den Cursor in einen vorhandenen Funktionsaufruf und drückt den Button **Get from Function**, wird der Name und die Parameter aus dem Funktionsaufruf ausgelesen.
 
-Result:
+Das Ergebnis könnte z.B. so aussehen:
 
 ```autoit
 ; #FUNCTION# ===================================================================
