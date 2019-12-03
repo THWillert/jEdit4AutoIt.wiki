@@ -1,6 +1,6 @@
 ### Function_Wizzard.bsh
 
-Erzeugt eine Funktionsbeschreibung, inklusve Bausteinrumpf.
+Erzeugt eine Funktionsbeschreibung, inklusive Bausteinrumpf.
 
 ![Wizzard](https://github.com/THWillert/jEdit4AutoIt/blob/master/images/au3_Function_Wizzard.png)
 
