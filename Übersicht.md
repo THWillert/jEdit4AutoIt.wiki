@@ -18,9 +18,8 @@ Erweitert jEdit zu einer IDE für [AutoIt](http://www.autoitscript.com).
 
 #### Ctags
 [Ctags](http://ctags.sourceforge.net/)
-
-auch
-[Universal-Ctags](https://github.com/universal-ctags) funktioniert.
+oder
+[Universal-Ctags](https://github.com/universal-ctags)
 
 #### jEdit-Plugins
 
