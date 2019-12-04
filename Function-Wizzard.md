@@ -29,3 +29,7 @@ Func READFUNCTIONS($SFILE, $BINTERNAL)
 
 EndFunc ;==> READFUNCTIONS
 ```
+
+### ToDo
+- [ ] Neuprogrammierung der Funktion **insertText**
+- [ ] Auslesen aller Daten aus vorhandener Beschreibung
