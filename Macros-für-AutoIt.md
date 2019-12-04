@@ -30,7 +30,7 @@ Ausnahme: Buffer_Switch_to_AutoIt_Mode
 |Include_Open|Include|Öffnet die Include-Datei an Cursor-Position in einem neuen Buffer.|
 ||**Documentation**||
 |Insert_AutoItVersion|Documentation|Fügt die verwendete AutoIt-Version an Cursor-Position ein.|
-| Update_Syntax |Documentation|Erstellt die Syntax der Funtion an Cursor-Positon, in der darüberliegenden Beschreibung neu.|
+|Doc_Update|Documentation|Erstellt die Syntax der Funtion an Cursor-Positon, in der darüberliegenden Beschreibung neu und aktualisiert das Datum.|
 ||**Programming**||
 |Insert_Message_Loop_(Select)|Programming|Variable Anzahl an Cases.|
 |Insert_Message_Loop_(Switch)|Programming|Variable Anzahl an Cases.|
