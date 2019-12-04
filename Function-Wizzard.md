@@ -4,7 +4,7 @@ Erzeugt eine Funktionsbeschreibung, inklusive Bausteinrumpf.
 
 ![Wizzard](https://github.com/THWillert/jEdit4AutoIt/blob/master/images/au3_Function_Wizzard.png)
 
-Stellt man den Cursor in einen vorhandenen Funktionsaufruf und drückt den Button **Get from Function**, wird der Name und die Parameter aus dem Funktionsaufruf ausgelesen.
+Stellt man den Cursor in einen vorhandenen Funktionsaufruf und aktiviert den Button **Get from Function**, werden der Name und die Parameter aus dem Funktionsaufruf ausgelesen.
 
 Das Ergebnis könnte z.B. so aussehen:
 
