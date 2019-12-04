@@ -31,5 +31,5 @@ EndFunc ;==> READFUNCTIONS
 ```
 
 ### ToDo
-- [ ] Neuprogrammierung der Funktion **insertText**
+- [ ] Neuprogrammierung der Funktion **insertText** (Template basiert)
 - [ ] Auslesen aller Daten aus vorhandener Beschreibung
