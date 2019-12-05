@@ -1,7 +1,7 @@
 ### Toggle.bsh
-Toggles words at cursor position, depending on the edit-mode.
+Wechselt das Wort an Cursor-Position, in Abhängigkeit vom Edit-Mode.
 
-Mode AutoItScript:
+#### AutoItScript
 
 | 1 | 2 |
 |--------|--------|
@@ -20,6 +20,6 @@ Mode AutoItScript:
 |Select	|Switch|
 |EndSelect	|EndSwitch|
 
-Installation of the config-files:
+### Installation
 
-`%appdata%/jEdit/toggle/EDITMODE/toggle.config`
+`%appdata%/jEdit/toggle/NAME_OF_THE_EDITMODE/toggle.config`
