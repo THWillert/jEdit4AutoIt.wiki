@@ -35,7 +35,7 @@ Listet folgendes in SideKick auf:
 --regex-AutoItScript=/^(.*?);#__DEBUG__/\1/Debug/i
 ```
 
-Falls die Datei schon anderweitig vorhanden ist, die Einträge einfach hinzufügen.
+> Falls die Datei schon anderweitig vorhanden ist, die Einträge einfach hinzufügen.
 
 #### Installation von Ctags und der Konfigurations-Datei in
 `%ProgramFiles%\Ctags\`
