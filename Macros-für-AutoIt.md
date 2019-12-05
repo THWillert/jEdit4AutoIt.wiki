@@ -1,6 +1,6 @@
 Diese Macros funtionieren nur, wenn sich der aktuelle Buffer im Mode **AutoItScript** befindet.
 
-Ausnahme: Buffer_Switch_to_AutoIt_Mode
+**Ausnahme:** Buffer_Switch_to_AutoIt_Mode
 
 ***
 
