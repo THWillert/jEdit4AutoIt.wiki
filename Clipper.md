@@ -1,5 +1,5 @@
 ### Clipper
-(Deprecated - use XInsert instead)
+> (Deprecated - use XInsert instead)
 
 Einträge für alle:
 - AutoIt Keywords
