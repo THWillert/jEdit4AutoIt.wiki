@@ -1,4 +1,4 @@
-In diesem [jEdit-Startup-Script](https://github.com/THWillert/jEdit4AutoIt/blob/master/jEdit/startup/Functions.bsh) wird befinden sich folgende Einstellungen und Funktionen für die mitgelieferten Macros (nicht für AutoIt):
+In diesem [jEdit-Startup-Script](https://github.com/THWillert/jEdit4AutoIt/blob/master/jEdit/startup/Functions.bsh) wird befinden sich folgende Einstellungen und Funktionen für die mitgelieferten Macros:
 
 * Global setting for the file-dialog in macros
 ```java
