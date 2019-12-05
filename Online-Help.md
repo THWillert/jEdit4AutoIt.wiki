@@ -1,3 +1,9 @@
 ### KeyWord_Search.bsh
 
-Opens the keyword under the cursor in the AutoIt help-file.
+Öffnet das Wort an Cursor-Position im AutoIt help-file.
+
+### Installation
+...
+
+### Konfiguration
+...
