@@ -24,5 +24,8 @@ Grafische Oberflächen für alle Commando-Zeilen Programme von AutoIt (Compiler,
 
 ![au3_Au3Stripper](https://raw.githubusercontent.com/THWillert/jEdit4AutoIt/master/images/au3_Au3Stripper.png)
 
-#### Requires
-Console-plugin
+### Benötigt
+Console-Plugin
+
+### ToDo
+- [ ] Compiler (Aut2Exe) Optionen erweitern 
