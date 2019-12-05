@@ -1,10 +1,26 @@
 ### Ctags + Sidekick-plugin + CtagsSidekick-plugin:
-Lists all Functions, Include-Files, Global and Local Variables, Enums, Regions and Options in the Sidekick-Plugin.
+Listet folgendes in SideKick auf:
+- Funktionen
+- Interne Funktionen
+- Include-Daten
+- Globale Variablen
+- Lokale Variablen
+- Statische Variablen
+- Enums
+- Regionen
+- Directiven
+- Optionen
+- \_\_DEBUG\_\_-Bereiche
 
 ![au3_Au3Tidy](https://thorsten-willert.de/Themen/jEdit/jEdit4AutoIt/bilder/Au3_Ctags_Sidekick.png)
 
-#### Entry for the ctags.cnf
+#### Benötigt
+- [Universal-Ctags](https://github.com/universal-ctags) (empfohlen)
+- oder [Ctags](http://ctags.sourceforge.net/) (nicht mehr weiterentwickelt - letzte Version von 2009)
+- Sidekick-plugin
+- CtagsSideKick-plugin
 
+#### Einträge für die Konfigurations-Datei ctags.cnf
 ```
 --regex-AutoItScript=/^[ \t]*func[ \t]+(__.*?)[\(]/\1/Functions - Internal/i
 --regex-AutoItScript=/^[ \t]*func[ \t]+(.*?)[\(]/\1/Functions/i
@@ -19,17 +35,17 @@ Lists all Functions, Include-Files, Global and Local Variables, Enums, Regions a
 --regex-AutoItScript=/^(.*?);#__DEBUG__/\1/Debug/i
 ```
 
-#### Installation in
+Falls die Datei schon anderweitig vorhanden ist, die Einträge einfach hinzufügen.
+
+#### Installation von Ctags und der Konfigurations-Datei in
+`%ProgramFiles%\Ctags\`
+
 `%ProgramFiles%\jEdit\ctags.cnf`
 
-#### Requires
-ctags + Sidekick-plugin + CtagsSideKick-plugin
-
-#### Installation of ctags in
-`%ProgramFiles%\ctags\`
-
-#### Parameters for CtagsSideKick and SideKick plugins
+#### Parameter für das CtagsSideKick und das SideKick Plugin
 
 ![au3_Au3Tidy](https://thorsten-willert.de/Themen/jEdit/jEdit4AutoIt/bilder/Au3_CtagsSideKick.png)
 ![au3_Au3Tidy](https://thorsten-willert.de/Themen/jEdit/jEdit4AutoIt/bilder/Au3_SideKick.png)
 
+### ToDo
+- [ ] Directiven nach Programmen aufteilen
