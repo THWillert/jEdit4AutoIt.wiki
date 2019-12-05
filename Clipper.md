@@ -1,14 +1,14 @@
 ### Clipper
 (Deprecated - use XInsert instead)
 
-Entries for all:
+Einträge für alle:
 - AutoIt Keywords
 - Functions
 - Statements
-- and UDFs
+- und UDFs (automatisch generiert, anhand er vohandenen UDFs)
 
 #### Installation in 
 `%appdata%/jedit/clipper/`
 
-#### Requires
+#### Benötigt
 Clipper-plugin
