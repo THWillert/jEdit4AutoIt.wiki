@@ -37,6 +37,9 @@ Ausnahme: Buffer_Switch_to_AutoIt_Mode
 |Insert_Select|Programming|Variable Anzahl an Cases.|
 |Insert_Switch|Programming|Variable Anzahl an Cases.|
 
+### ToDo
+- [ ] Run-Macro ohne die GUI des Consolen-Plugins
+
 
 
  
