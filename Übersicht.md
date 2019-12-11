@@ -1,5 +1,5 @@
 ## Übersicht
-Erweitert jEdit zu einer IDE für [AutoIt](http://www.autoitscript.com).
+Erweitert [jEdit](http://www.jedit.org/) zu einer IDE für [AutoIt](http://www.autoitscript.com).
 
 ![jEdit4AutoIt](https://raw.githubusercontent.com/THWillert/jEdit4AutoIt/master/images/jEdit4AutoIt.png)
 
