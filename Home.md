@@ -20,7 +20,7 @@ Bis dahin bitte [jEdit4AutoIt](http://jedit4autoit.thorsten-willert.de/) benutze
 
 ## Macros
 - AutoIt
-  - [Macros](https://github.com/THWillert/jEdit4AutoIt/wiki/Macros-for-AutoIt)
+  - [Macros](https://github.com/THWillert/jEdit4AutoIt/wiki/Macros-f%C3%BCr-AutoIt)
   - [Function Wizzard](https://github.com/THWillert/jEdit4AutoIt/wiki/Function-Wizzard)
   - [Simple Präprozessor](https://github.com/THWillert/jEdit4AutoIt/wiki/Simple-Pr%C3%A4prozessor)
 - Für alle Edit-Modes
