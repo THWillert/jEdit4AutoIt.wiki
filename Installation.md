@@ -1,28 +1,54 @@
 ## Installation
-Just copy all directories in the archiv to the following directories:
+Die gesamte Verzeichnis Struktur nach `%appdata%\jedit` kopieren.
 
+### Verzeichnisse (Übersicht)
+- jEdit/
+  - autoitscript/ 
+    - Templates/
+  - clipper/
+  - console/
+    - commando/
+  - contexthelp/autoitscript/
+  - macros/
+    - AutoItScript/
+    - Edit/
+  - startup/
+  - toggle/
+  - xinsert/
 
+### Edit-Mode
 
-|Source|Destination|
-|--------|--------|
-|%programfiles% | %programfiles% |
-|C:\Program Files\ | %appdata% |
-|%appdata%\jedit|C:\Users\YourUserName\AppData\Roaming\jedit|
-
-
-and add the edit-mode to your catalog-file. After you have installed all files, you have to run the macro "Macros/AutoIt/Update UDFs".
-It updates the edit-mode, XInsert and Clipper files to your installed UDFs.
-
-Edit-Mode
-Installation in:
-
-`%programfiles%/jEdit/modes/`
-
-Edit-mode entry in:
+In die Datei
 
 `%programfiles%/jEdit/modes/catalog`
+
+folgendes eintragen:
 
 ```xml
 <MODE NAME="autoitscript"       FILE="au3.xml"
                                 FILE_NAME_GLOB="*.{au3}"/>
 ```
+
+
+### Anpassung an die aktuelle AutoIt Version und die vorhandenen Include-Dateien
+Nach der Installation das Macro `Macros/AutoIt/Update UDFs` starten.
+
+Diese führt ein Update für
+- den Edit-Mode
+- XInsert
+- Clipper
+
+durch und erstellt eine Liste der vorhandenen Include-Dateien und deren Funktionen
+
+### Konfiguration der Plugins
+...
+
+### Konfiguration der Tastenzuordnung
+...
+
+### Konfiguration des Context-Menüs
+...
+
+### Abschluss
+
+jEdit neu Starten, damit alle Anpassungen sicher übernommen werden.
