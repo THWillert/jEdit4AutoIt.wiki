@@ -1,5 +1,3 @@
-### Console commando-files
-
 Grafische Oberflächen für alle Commando-Zeilen Programme von AutoIt (Compiler, Tidy usw.)
 
 - au3_Au3check.xml
@@ -24,8 +22,12 @@ Grafische Oberflächen für alle Commando-Zeilen Programme von AutoIt (Compiler,
 
 ![au3_Au3Stripper](https://raw.githubusercontent.com/THWillert/jEdit4AutoIt/master/images/au3_Au3Stripper.png)
 
-### Benötigt
+## Installation
+
+`%appdata&\jEdit\console\commando\`
+
+## Benötigt
 Console-Plugin
 
-### ToDo
+## ToDo
 - [ ] Compiler (Aut2Exe) Optionen erweitern 
