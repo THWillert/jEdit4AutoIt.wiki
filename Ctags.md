@@ -1,4 +1,4 @@
-### Ctags + Sidekick-plugin + CtagsSidekick-plugin:
+## Ctags + Sidekick-plugin + CtagsSidekick-plugin:
 Listet folgendes in SideKick auf:
 - Funktionen
 - Interne Funktionen
@@ -10,15 +10,29 @@ Listet folgendes in SideKick auf:
 - Regionen
 - Directiven
 - Optionen
-- \_\_DEBUG\_\_-Bereiche
+- \_\_DEBUG\_\_-Bereiche ([siehe AutoIt-Macros](https://github.com/THWillert/jEdit4AutoIt/wiki/Macros-f%C3%BCr-AutoIt))
 
 ![au3_Au3Tidy](https://thorsten-willert.de/Themen/jEdit/jEdit4AutoIt/bilder/Au3_Ctags_Sidekick.png)
 
-#### Benötigt
+## Benötigt
 - [Universal-Ctags](https://github.com/universal-ctags) (empfohlen)
 - oder [Ctags](http://ctags.sourceforge.net/) (nicht mehr weiterentwickelt - letzte Version von 2009)
 - Sidekick-plugin
 - CtagsSideKick-plugin
+
+## Installation
+
+### Installation von Ctags
+
+`%ProgramFiles%\Ctags\`
+
+#### Parameter für das CtagsSideKick-Plugin
+
+![au3_Au3Tidy](https://thorsten-willert.de/Themen/jEdit/jEdit4AutoIt/bilder/Au3_CtagsSideKick.png)
+
+### Installation der Ctags-Konfigurations-Datei
+
+`%ProgramFiles%\jEdit\ctags.cnf`
 
 #### Einträge für die Konfigurations-Datei ctags.cnf
 ```
@@ -37,15 +51,9 @@ Listet folgendes in SideKick auf:
 
 > Falls die Datei schon anderweitig vorhanden ist, die Einträge einfach hinzufügen.
 
-#### Installation von Ctags und der Konfigurations-Datei in
-`%ProgramFiles%\Ctags\`
+### Parameter für das SideKick Plugin
 
-`%ProgramFiles%\jEdit\ctags.cnf`
-
-#### Parameter für das CtagsSideKick und das SideKick Plugin
-
-![au3_Au3Tidy](https://thorsten-willert.de/Themen/jEdit/jEdit4AutoIt/bilder/Au3_CtagsSideKick.png)
 ![au3_Au3Tidy](https://thorsten-willert.de/Themen/jEdit/jEdit4AutoIt/bilder/Au3_SideKick.png)
 
-### ToDo
-- [ ] Directiven nach Programmen aufteilen
+## ToDo
+- [ ] Directiven nach Programmen aufteilen (Tidy, Wrapper ... )
