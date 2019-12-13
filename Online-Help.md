@@ -1,9 +1,7 @@
-### KeyWord_Search.bsh
+Das Macro **KeyWord_Search.bsh** öffnet das Wort an Cursor-Position in der AutoIt-Hilfe.
 
-Öffnet das Wort an Cursor-Position in der AutoIt-Hilfe.
-
-### Installation
+## Installation
 ...
 
-### Konfiguration
+## Konfiguration
 ...
