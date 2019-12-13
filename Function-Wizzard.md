@@ -1,6 +1,4 @@
-### Function_Wizzard.bsh
-
-Erzeugt eine Funktionsbeschreibung, inklusive Bausteinrumpf.
+Das Macro **Function_Wizzard.bsh** erzeugt eine Funktionsbeschreibung, inklusive Bausteinrumpf.
 
 ![Wizzard](https://github.com/THWillert/jEdit4AutoIt/blob/master/images/au3_Function_Wizzard.png)
 
@@ -30,6 +28,6 @@ Func READFUNCTIONS($SFILE, $BINTERNAL)
 EndFunc ;==> READFUNCTIONS
 ```
 
-### ToDo
+## ToDo
 - [ ] Neuprogrammierung der Funktion **insertText** (Template basiert)
 - [ ] Auslesen aller Daten aus vorhandener Beschreibung
