@@ -1,9 +1,9 @@
-## Übersicht
+## Allgemeines
 Erweitert [jEdit](http://www.jedit.org/) zu einer IDE für [AutoIt](http://www.autoitscript.com).
 
 ![jEdit4AutoIt](https://raw.githubusercontent.com/THWillert/jEdit4AutoIt/master/images/jEdit4AutoIt.png)
 
-### Beinhaltet:
+## Beinhaltet:
 
 - Edit-mode
 - Commando files
@@ -11,17 +11,17 @@ Erweitert [jEdit](http://www.jedit.org/) zu einer IDE für [AutoIt](http://www.a
 - Clipper libraries
 - Macros (AutoIt und allgemeine)
 
-### Benötigte Plugins und Software:
+## Benötigte Plugins und Software:
 
-#### AutoIt
+### AutoIt
  Eine vorhandene Installation von AutoIt und aller benötigten Zusatsoftware, wie z.B. Tidy ...
 
-#### Ctags
+### Ctags
 [Ctags](http://ctags.sourceforge.net/)
 oder
 [Universal-Ctags](https://github.com/universal-ctags)
 
-#### jEdit-Plugins
+### jEdit-Plugins
 
 - [Console](http://plugins.jedit.org/plugins/?Console)
 - [Clipper](http://plugins.jedit.org/plugins/?Clipper)
@@ -31,7 +31,7 @@ oder
 
 Alle Plugins können über den in jEdit integrierten Plugin-Manager installiert werden.
 
-#### Zusätzliche empfohlene Plugins:
+### Zusätzliche empfohlene Plugins:
 
 - Context Menu
 - Column Ruler
