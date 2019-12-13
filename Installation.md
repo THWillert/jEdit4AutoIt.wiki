@@ -1,4 +1,4 @@
-## Installation
+## Grundsätzliche Installation
 Die gesamte Verzeichnis Struktur nach `%appdata%\jedit` kopieren.
 
 ### Verzeichnisse (Übersicht)
@@ -16,7 +16,7 @@ Die gesamte Verzeichnis Struktur nach `%appdata%\jedit` kopieren.
   - toggle/
   - xinsert/
 
-### Edit-Mode
+## Edit-Mode
 
 In die Datei
 
@@ -30,7 +30,7 @@ folgendes eintragen:
 ```
 
 
-### Anpassung an die aktuelle AutoIt Version und die vorhandenen Include-Dateien
+## Anpassung an die aktuelle AutoIt Version und die vorhandenen Include-Dateien
 Nach der Installation das Macro `Macros/AutoIt/Update UDFs` starten.
 
 Diese führt ein Update für
@@ -39,6 +39,8 @@ Diese führt ein Update für
 - Clipper
 
 durch und erstellt eine Liste der vorhandenen Include-Dateien und deren Funktionen
+
+## Konfiguration
 
 ### Konfiguration der Plugins
 ...
@@ -49,6 +51,6 @@ durch und erstellt eine Liste der vorhandenen Include-Dateien und deren Funktion
 ### Konfiguration des Context-Menüs
 ...
 
-### Abschluss
+## Abschluss
 
 jEdit neu Starten, damit alle Anpassungen sicher übernommen werden.
