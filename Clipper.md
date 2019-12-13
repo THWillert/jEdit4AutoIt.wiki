@@ -1,4 +1,3 @@
-### Clipper
 > ![Veraltet](https://github.com/THWillert/jEdit4AutoIt/blob/master/images/_Clipper_veraltet.svg)
 
 Einträge für alle:
