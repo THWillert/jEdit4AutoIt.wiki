@@ -1,7 +1,6 @@
-### Toggle.bsh
-Wechselt das Wort an Cursor-Position, in Abhängigkeit vom Edit-Mode.
+Das Macro **Toggle.bsh** wechselt das Wort an Cursor-Position, in Abhängigkeit vom Edit-Mode.
 
-#### AutoItScript
+### AutoItScript
 
 | 1 | 2 |
 |--------|--------|
@@ -20,6 +19,6 @@ Wechselt das Wort an Cursor-Position, in Abhängigkeit vom Edit-Mode.
 |Select	|Switch|
 |EndSelect	|EndSwitch|
 
-### Installation
+## Installation
 
 `%appdata%/jEdit/toggle/NAME_OF_THE_EDITMODE/toggle.config`
