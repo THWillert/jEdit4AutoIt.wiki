@@ -1,17 +1,19 @@
 ### PP 	Simple preprocessor:
 (would be replaced by FreeMarker / FMPP)
 
-With the following statements and constants:
-- #define	Definition of simple macros
-- #undefine / #undef	removing a macro
-- #ifdef / #elif / #else / #endif	Conditional statement (not nestable yet)
-- \_\_TIME_\_	Replaced with the current time
-- \_\_DATE_\_	Replaced with the current date
-- \_\_DATE_AND_TIME_\_	Replaced with the current date and time
-- \_\_NAME_\_	Replaced with full filename
-- \_\_FILE_\_	Replaced with filename
-- \_\_AUTOIT_VERSION_\_	Replaced with the version of AutoIt
-- \_\_AUTOIT_BETAVERSION_\_	Replaced with the beta-version of AutoIt
+| Statements and constants |  |
+|--------|--------|
+|    #define    |   Definition of simple macros     |
+|     #undefine / #undef   |   removs a macro     |
+|    #ifdef / #elif / #else / #endif    |    Conditional statement (not nestable yet)    |
+|    \_\_TIME\_\_    |    Replaced with the current time    |
+|    \_\_DATE\_\_    |   Replaced with the current date     |
+|    \_\_DATE\_AND\_TIME\_\_     |    	Replaced with the current date and time    |
+|    \_\_NAME\_\_    |    Replaced with full filename    |
+|    \_\_FILE\_\_    |   Replaced with filename     |
+|    \_\_AUTOIT\_VERSION\_\_    |    Replaced with the version number of AutoIt    |
+|    \_\_AUTOIT\_BETAVERSION\_\_    |   Replaced with the beta-version number of AutoIt     |
+
 
 
 Replaces:
