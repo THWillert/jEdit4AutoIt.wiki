@@ -2,8 +2,6 @@
 
 In Arbeit ...
 
-Bis dahin bitte [jEdit4AutoIt](http://jedit4autoit.thorsten-willert.de/) benutzen.
-
 ## Allgemeines
 - [Übersicht](https://github.com/THWillert/jEdit4AutoIt/wiki/%C3%9Cbersicht)
 - [Installation](https://github.com/THWillert/jEdit4AutoIt/wiki/Installation)
